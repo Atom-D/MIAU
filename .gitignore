@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# virtual environment
+.venv/
+venv/
+
+# IDE
+.idea/
+
+# MIAU runtime files
+numba_cache/
+output/
+bpm_cache.json
+
+# OS
+.DS_Store
+Thumbs.db
