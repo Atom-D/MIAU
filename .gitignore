@@ -1,6 +1,8 @@
 .idea/
 .venv/
 __pycache__/
+*.pyc
 numba_cache/
 output/
 music/
+bpm_cache.json
